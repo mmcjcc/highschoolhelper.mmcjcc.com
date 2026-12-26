@@ -1,0 +1,9 @@
+:root { --ink: #1f2f4d; --paper: #fbfaf7; --line: #d9dee8; --accent: #0f766e; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.6 system-ui, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 1rem; }
+h2 { font-size: 1.2rem; margin: 2.25rem 0 0.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+p { margin: 0 0 0.9rem; }
+a { color: var(--accent); }
+.date { margin-top: 2.5rem; font-size: 0.95rem; }
